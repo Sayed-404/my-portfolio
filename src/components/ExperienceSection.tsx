@@ -6,15 +6,11 @@ const experiences = [
     company: 'Zone Trading Company — Saudi Arabia (Remote)',
     duration: 'May 2025 – Present',
     responsibilities: [
-      'Provisioning and managing OCI resources (Compute, Storage, Networking, Security)',
-      'Designing and securing Virtual Cloud Networks (VCNs), subnets, route tables, Security Lists, and NSGs',
-      'Deploying and configuring OCI Load Balancers with health checks for high availability',
-      'Implementing secure access with OCI Bastion and IAM policies',
-      'Configuring OS Management Hub for patching, monitoring, and updates',
-      'Enhancing security posture using Cloud Guard, Security Zones, and Web Application Firewall (WAF)',
-      'Troubleshooting and analyzing network traffic with Network Path Analyzer and Network Visualizer',
-      'Supporting hybrid connectivity with Site-to-Site VPN (IPsec)',
-      'Monitoring cost and usage through OCI Billing & Cost Management',
+      'Design and operate secure VCN architectures — subnets, route tables, security lists and NSGs — for enterprise OCI environments',
+      'Deploy and maintain OCI Load Balancers and Bastion services for high availability and secure access',
+      'Implement OCI security controls — IAM policies, Cloud Guard, Security Zones and Web Application Firewall',
+      'Support hybrid connectivity over Site-to-Site IPSec VPN, and manage Block, File and Object Storage alongside OS Management Hub patching',
+      'Contributed to a Saudi enterprise OCI implementation: compartments, secure VCN, public and private subnets, routing and load balancers',
     ],
   },
   {
@@ -40,12 +36,12 @@ const ExperienceSection = () => {
           <div className="card-base">
             <div className="space-y-10">
               {experiences.map((exp, index) => (
-                <div key={index} className="border-l-2 border-primary pl-6 relative">
-                  <div className="absolute left-[-5px] top-0 w-2 h-2 rounded-full bg-primary" />
+                <div key={index} className="relative md:border-l-2 md:border-primary md:pl-6">
+                  <div className="hidden md:block absolute left-[-5px] top-0 w-2 h-2 rounded-full bg-primary" />
                   <div className="flex flex-col md:flex-row md:items-start md:justify-between gap-2 mb-4">
                     <div>
-                      <h3 className="text-lg md:text-xl font-semibold text-foreground">{exp.title}</h3>
-                      <p className="text-muted-foreground italic text-sm md:text-base">{exp.company}</p>
+                      <h3 className="text-[17px] font-semibold text-foreground">{exp.title}</h3>
+                      <p className="text-muted-foreground italic text-[15px]">{exp.company}</p>
                     </div>
                     <span className="inline-block px-3 py-1 bg-primary/10 text-primary text-sm rounded-full self-start">
                       {exp.duration}
@@ -53,8 +49,8 @@ const ExperienceSection = () => {
                   </div>
                   <ul className="space-y-2">
                     {exp.responsibilities.map((resp, i) => (
-                      <li key={i} className="flex gap-3 text-sm text-muted-foreground">
-                        <span className="text-primary font-bold mt-1">•</span>
+                      <li key={i} className="flex gap-3 text-[15px] leading-[1.65] text-muted-foreground">
+                        <span className="text-accent font-bold mt-1 leading-none" aria-hidden="true">•</span>
                         <span>{resp}</span>
                       </li>
                     ))}

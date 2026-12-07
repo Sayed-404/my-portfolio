@@ -23,17 +23,23 @@ const TypingEffect = ({ text, speed = 100, className = '' }: TypingEffectProps) 
   }, [currentIndex, text, speed]);
 
   useEffect(() => {
+    if (currentIndex >= text.length) {
+      setShowCursor(false);
+      return;
+    }
     const cursorInterval = setInterval(() => {
       setShowCursor(prev => !prev);
     }, 500);
 
     return () => clearInterval(cursorInterval);
-  }, []);
+  }, [currentIndex, text.length]);
 
   return (
     <span className={className}>
       {displayText}
-      <span className={`inline-block w-0.5 h-[1em] bg-primary ml-1 align-middle ${showCursor ? 'opacity-100' : 'opacity-0'}`} />
+      {currentIndex < text.length && (
+        <span className={`inline-block w-0.5 h-[1em] bg-primary ml-1 align-middle ${showCursor ? 'opacity-100' : 'opacity-0'}`} />
+      )}
     </span>
   );
 };

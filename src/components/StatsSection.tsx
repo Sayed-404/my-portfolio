@@ -1,12 +1,13 @@
 import { Award, Briefcase, Calendar, Code } from 'lucide-react';
 import AnimatedCounter from './AnimatedCounter';
 import ScrollReveal from './ScrollReveal';
+import { totalSkills } from './SkillsSection';
 
 const stats = [
   { icon: Calendar, value: 1, suffix: '+', label: 'Years Experience' },
   { icon: Award, value: 12, suffix: '', label: 'Certifications' },
   { icon: Briefcase, value: 2, suffix: '', label: 'Companies' },
-  { icon: Code, value: 13, suffix: '', label: 'Skills' },
+  { icon: Code, value: totalSkills, suffix: '', label: 'Skills' },
 ];
 
 const StatsSection = () => {
