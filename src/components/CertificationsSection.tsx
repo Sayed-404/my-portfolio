@@ -89,6 +89,15 @@ const CSS = `
 .cf-logo{position:relative;flex:0 0 auto;width:46px;height:34px;border-radius:10px;display:flex;align-items:center;justify-content:center;
   background:rgba(129,140,248,.16);color:#c7d2fe;transition:transform .4s ease,background-color .3s ease}
 .cf-card:hover .cf-logo{transform:scale(1.08);background:rgba(129,140,248,.26)}
+/* light mode: cards need a real border, a white surface and darker marks */
+.light .cf-card{border-color:hsl(215 24% 82%);background:#fff;box-shadow:0 1px 2px rgba(15,23,42,.05)}
+.light .cf-card:hover{border-color:transparent;background:#fff;box-shadow:0 20px 45px -22px rgba(49,46,129,.45)}
+.light .cf-static:hover{border-color:hsl(215 24% 82%);background:#fff;box-shadow:0 1px 2px rgba(15,23,42,.05)}
+.light .cf-logo{background:rgba(55,48,163,.10);color:#312e81}
+.light .cf-card:hover .cf-logo{background:rgba(55,48,163,.16)}
+.light .cf-sheen{display:none}
+.light .cf-card svg{color:hsl(215 25% 38%)}
+.light .cf-card:hover svg{color:hsl(231 72% 42%)}
 @media(prefers-reduced-motion:reduce){
   .cf-card{opacity:1;transform:none;transition:none}
   .cf-card:hover{transform:none}
