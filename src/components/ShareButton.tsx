@@ -5,7 +5,7 @@ const ShareButton = () => {
   const [isOpen, setIsOpen] = useState(false);
   const [copied, setCopied] = useState(false);
 
-  const pageUrl = window.location.href;
+  const pageUrl = window.location.href.split('#')[0];
   const pageTitle = 'Sayed Mohamed Sayed | OCI Infrastructure Engineer';
 
   const shareLinks = [
@@ -47,10 +47,10 @@ const ShareButton = () => {
 
   return (
     <>
-      {/* Share Button */}
+      {/* Share Button — desktop only; mobile uses the drawer menu */}
       <button
         onClick={() => setIsOpen(!isOpen)}
-        className="fixed bottom-40 right-6 z-50 w-12 h-12 rounded-full bg-primary text-primary-foreground flex items-center justify-center shadow-lg transition-all duration-300 hover:scale-110 opacity-90 hover:opacity-100"
+        className="hidden md:flex fixed bottom-40 right-6 z-50 w-12 h-12 rounded-full bg-primary text-primary-foreground items-center justify-center shadow-lg transition-all duration-300 hover:scale-110 opacity-90 hover:opacity-100"
         aria-label="Share"
       >
         {isOpen ? <X size={20} /> : <Share2 size={20} />}
@@ -58,7 +58,7 @@ const ShareButton = () => {
 
       {/* Share Menu */}
       <div
-        className={`fixed bottom-56 right-6 z-50 flex flex-col gap-3 transition-all duration-300 ${
+        className={`hidden md:flex fixed bottom-56 right-6 z-50 flex-col gap-3 transition-all duration-300 ${
           isOpen ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-4 pointer-events-none'
         }`}
       >

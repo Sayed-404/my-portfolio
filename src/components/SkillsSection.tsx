@@ -1,34 +1,17 @@
 import ScrollReveal from './ScrollReveal';
-import ProgressBar from './ProgressBar';
 
 const skillCategories = [
   {
     name: 'Cloud',
-    skills: [
-      { name: 'OCI Compute', percentage: 90 },
-      { name: 'OCI Storage', percentage: 85 },
-      { name: 'Load Balancers', percentage: 88 },
-      { name: 'VCN Design', percentage: 92 },
-      { name: 'IAM Policies', percentage: 85 },
-    ],
+    skills: ['OCI Compute', 'OCI Storage', 'Load Balancers', 'VCN Design', 'IAM Policies'],
   },
   {
     name: 'Networking & Security',
-    skills: [
-      { name: 'Networking', percentage: 90 },
-      { name: 'Firewalls', percentage: 85 },
-      { name: 'Security', percentage: 88 },
-      { name: 'Cloud Guard', percentage: 80 },
-    ],
+    skills: ['Networking', 'Firewalls', 'Security', 'Cloud Guard'],
   },
   {
     name: 'Programming & Tools',
-    skills: [
-      { name: 'Linux', percentage: 85 },
-      { name: 'SQL', percentage: 80 },
-      { name: 'Python', percentage: 70 },
-      { name: 'Virtualization', percentage: 82 },
-    ],
+    skills: ['Linux', 'SQL', 'Python', 'Virtualization'],
   },
 ];
 
@@ -43,32 +26,17 @@ const SkillsSection = () => {
           <div className="card-base">
             <div className="grid md:grid-cols-2 gap-10">
               {skillCategories.map((category, catIndex) => (
-                <div key={catIndex} className={catIndex === 2 ? 'md:col-span-2' : ''}>
-                  <h4 className="text-primary font-semibold mb-6 text-center">{category.name}</h4>
-                  <div className="space-y-5">
-                    {category.skills.map((skill, skillIndex) => (
-                      <ProgressBar
-                        key={skillIndex}
-                        skill={skill.name}
-                        percentage={skill.percentage}
-                        delay={skillIndex * 100}
-                      />
+                <div key={category.name} className={catIndex === 2 ? 'md:col-span-2' : ''}>
+                  <h4 className="text-primary font-semibold mb-5 text-center">{category.name}</h4>
+                  <div className="flex flex-wrap justify-center gap-3">
+                    {category.skills.map((skill) => (
+                      <span key={skill} className="skill-badge px-3 py-1.5 text-xs md:px-4 md:py-2 md:text-sm">
+                        {skill}
+                      </span>
                     ))}
                   </div>
                 </div>
               ))}
-            </div>
-
-            {/* Soft Skills as badges */}
-            <div className="mt-10 pt-8 border-t border-border">
-              <h4 className="text-primary font-semibold mb-4 text-center">Soft Skills</h4>
-              <div className="flex flex-wrap justify-center gap-3">
-                {['Troubleshooting', 'Teamwork', 'Problem Solving', 'Communication', 'Leadership'].map((skill, i) => (
-                  <span key={i} className="skill-badge">
-                    {skill}
-                  </span>
-                ))}
-              </div>
             </div>
           </div>
         </ScrollReveal>

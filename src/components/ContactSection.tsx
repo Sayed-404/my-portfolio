@@ -1,5 +1,7 @@
-import { Mail, Linkedin } from 'lucide-react';
+import { Mail, Linkedin, Github } from 'lucide-react';
 import ScrollReveal from './ScrollReveal';
+
+const CV_URL = `${import.meta.env.BASE_URL}cv/Sayed-Mohamed-Sayed-CV.pdf`;
 
 const ContactSection = () => {
   return (
@@ -30,6 +32,27 @@ const ContactSection = () => {
                 <Linkedin size={18} />
                 Visit LinkedIn
               </a>
+              <a
+                href="https://github.com/Sayed-404"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="inline-flex items-center gap-2 px-6 py-3 bg-card text-foreground border border-border rounded-full font-medium hover:bg-primary hover:text-primary-foreground hover:border-primary transition-all duration-300"
+              >
+                <Github size={18} />
+                GitHub
+              </a>
+              {/* CV button — hidden until a real CV PDF exists at public/cv/Sayed-Mohamed-Sayed-CV.pdf.
+                  To restore: uncomment the block below and re-import Download from lucide-react.
+
+              <a
+                href={CV_URL}
+                download
+                className="inline-flex items-center gap-2 px-6 py-3 bg-card text-foreground border border-border rounded-full font-medium hover:bg-primary hover:text-primary-foreground hover:border-primary transition-all duration-300"
+              >
+                <Download size={18} />
+                Download CV
+              </a>
+              */}
             </div>
           </div>
         </ScrollReveal>
