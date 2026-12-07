@@ -16,7 +16,7 @@ const EducationSection = () => {
               </div>
               <div>
                 <h3 className="text-xl font-semibold text-foreground">B.Sc. in Computers and Information</h3>
-                <p className="text-primary font-medium mt-1">Assiut University</p>
+                <p className="text-primary font-medium mt-1">Egyptian E-Learning University</p>
                 <span className="inline-block mt-2 px-3 py-1 bg-primary/10 text-primary text-sm rounded-full">
                   2020 - 2024
                 </span>

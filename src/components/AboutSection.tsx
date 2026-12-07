@@ -16,7 +16,7 @@ const AboutSection = () => {
               Currently, I'm working at <span className="text-primary font-semibold">Zone Trading Company</span>, where I build and maintain secure and scalable cloud infrastructures, integrating hybrid data center solutions and applying Oracle's best security practices.
             </p>
             <p className="text-muted-foreground leading-relaxed mt-4 text-sm md:text-base">
-              I hold a B.Sc. in Computers and Information from Assiut University (Class of 2024), where I achieved an <span className="text-secondary font-semibold">A+</span> for my graduation project — an AI-Based Human Resource Management System.
+              I hold a B.Sc. in Computers and Information from the Egyptian E-Learning University (Class of 2024), where I achieved an <span className="text-secondary font-semibold">A+</span> for my graduation project — an AI-Based Human Resource Management System.
             </p>
             <p className="text-muted-foreground leading-relaxed mt-4 text-sm md:text-base">
               I'm passionate about cloud architecture, automation, and cybersecurity, and I continuously develop my expertise through certifications such as OCI Architect Associate, OCI Networking Professional, and CompTIA Security+.

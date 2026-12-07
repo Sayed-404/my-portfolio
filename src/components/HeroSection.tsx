@@ -1,10 +1,10 @@
-import { Mail, Linkedin, Github } from 'lucide-react';
+import { Mail, Linkedin, Github, Download } from 'lucide-react';
 import profileImage from '@/assets/profile.jpg';
 import TypingEffect from './TypingEffect';
 
 // PHOTO: drop a head-and-shoulders photo in at src/assets/profile.jpg
 // (square, 420x420 or larger, JPEG). Keep the same file name — nothing else to change.
-// CV_URL is kept for the Download CV button, which is commented out below until a real PDF exists.
+// The CV lives at public/cv/Sayed-Mohamed-Sayed-CV.pdf — replace that file to update the download.
 const CV_URL = `${import.meta.env.BASE_URL}cv/Sayed-Mohamed-Sayed-CV.pdf`;
 
 const HeroSection = () => {
@@ -60,18 +60,15 @@ const HeroSection = () => {
         </a>
       </div>
 
-      {/* CV button — hidden until a real CV PDF exists at public/cv/Sayed-Mohamed-Sayed-CV.pdf.
-          To restore: uncomment the block below and re-import Download from lucide-react.
-
+      {/* CV */}
       <a
         href={CV_URL}
-        download
+        download="Sayed-Mohamed-Sayed-CV.pdf"
         className="mt-8 inline-flex items-center gap-2 px-6 py-3 bg-primary text-primary-foreground rounded-full font-medium hover:bg-primary/80 transition-all duration-300"
       >
         <Download size={18} />
         Download CV
       </a>
-      */}
 
       {/* Scroll Indicator */}
       <div className="absolute bottom-8 left-1/2 -translate-x-1/2 animate-float">
