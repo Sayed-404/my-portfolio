@@ -6,7 +6,7 @@ const stats = [
   { icon: Calendar, value: 1, suffix: '+', label: 'Years Experience' },
   { icon: Award, value: 12, suffix: '', label: 'Certifications' },
   { icon: Briefcase, value: 2, suffix: '', label: 'Companies' },
-  { icon: Code, value: 15, suffix: '+', label: 'Skills' },
+  { icon: Code, value: 13, suffix: '', label: 'Skills' },
 ];
 
 const StatsSection = () => {

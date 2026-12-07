@@ -12,3 +12,5 @@ Allow: /
 
 User-agent: *
 Allow: /
+
+Sitemap: https://sayed-404.github.io/my-portfolio/sitemap.xml

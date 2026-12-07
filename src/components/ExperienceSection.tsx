@@ -4,7 +4,7 @@ const experiences = [
   {
     title: 'OCI Infrastructure Engineer',
     company: 'Zone Trading Company — Egypt',
-    duration: 'Present',
+    duration: 'May 2025 – Present',
     responsibilities: [
       'Provisioning and managing OCI resources (Compute, Storage, Networking, Security)',
       'Designing and securing Virtual Cloud Networks (VCNs), subnets, route tables, Security Lists, and NSGs',

@@ -21,9 +21,6 @@ const AboutSection = () => {
             <p className="text-muted-foreground leading-relaxed mt-4 text-sm md:text-base">
               I'm passionate about cloud architecture, automation, and cybersecurity, and I continuously develop my expertise through certifications such as OCI Architect Associate, OCI Networking Professional, and CompTIA Security+.
             </p>
-            <p className="text-muted-foreground leading-relaxed mt-4 text-sm md:text-base">
-              Beyond the tech side, I value <span className="text-primary">teamwork</span>, <span className="text-primary">innovation</span>, and <span className="text-primary">continuous learning</span> — always striving to deliver reliable, efficient, and secure cloud environments.
-            </p>
           </div>
         </ScrollReveal>
       </div>

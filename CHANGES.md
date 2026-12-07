@@ -65,6 +65,20 @@ to `main`, so pushing these files is enough to deploy.
 - **Fixed while there:** the old icon links were absolute (`/favicon.png`), which on GitHub Pages resolved
   to the domain root and 404'd — the tab was showing no site icon at all. The links now use `%BASE_URL%`.
 
+## Polish pass
+
+- **`public/sitemap.xml`** added (the URL 404'd) and `robots.txt` now carries the `Sitemap:` line.
+  Canonical tag was already correct (`https://sayed-404.github.io/my-portfolio/`) and is unchanged.
+- **Heading order** fixed: skill category headings were `h4` under an `h2` with no `h3`; they are `h3` now.
+  Full outline is H1 name → H2 per section → H3 per item, no skips.
+- **Alt text** on the hero photo: "Sayed Mohamed Sayed, OCI Infrastructure Engineer".
+- **About**: dropped the closing "Beyond the tech side, I value teamwork, innovation..." paragraph — filler with
+  no information in it.
+- **Contact**: "I'm always open to new opportunities and collaborations. Feel free to reach out!" replaced with
+  "Open to cloud and infrastructure roles. Email or LinkedIn both reach me directly."
+- **Experience**: the current role was dated only "Present"; it now reads "May 2025 – Present" (his CV's start date).
+- **Stats**: the Skills counter said "15+" while the section lists 13; it now says 13.
+
 ## Added
 
 - **`.gitignore`** — the repo had none, so `node_modules` and `dist` were one `git add -A` away from being

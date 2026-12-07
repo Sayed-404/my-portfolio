@@ -15,7 +15,7 @@ const HeroSection = () => {
         <div className="w-44 h-44 md:w-52 md:h-52 rounded-full overflow-hidden border-4 border-primary animate-pulse-glow transition-transform duration-500 group-hover:scale-105 group-hover:rotate-3">
           <img
             src={profileImage}
-            alt="Sayed Mohamed Sayed"
+            alt="Sayed Mohamed Sayed, OCI Infrastructure Engineer"
             className="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110"
           />
         </div>

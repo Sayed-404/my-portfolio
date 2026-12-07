@@ -13,7 +13,7 @@ const ContactSection = () => {
         <ScrollReveal delay={100}>
           <div className="card-base text-center">
             <p className="text-muted-foreground mb-6 text-sm md:text-base">
-              I'm always open to new opportunities and collaborations. Feel free to reach out!
+              Open to cloud and infrastructure roles. Email or LinkedIn both reach me directly.
             </p>
             <div className="flex flex-wrap justify-center gap-4">
               <a

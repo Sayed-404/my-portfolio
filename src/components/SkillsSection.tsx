@@ -27,7 +27,7 @@ const SkillsSection = () => {
             <div className="grid md:grid-cols-2 gap-10">
               {skillCategories.map((category, catIndex) => (
                 <div key={category.name} className={catIndex === 2 ? 'md:col-span-2' : ''}>
-                  <h4 className="text-primary font-semibold mb-5 text-center">{category.name}</h4>
+                  <h3 className="text-primary font-semibold mb-5 text-center">{category.name}</h3>
                   <div className="flex flex-wrap justify-center gap-3">
                     {category.skills.map((skill) => (
                       <span key={skill} className="skill-badge px-3 py-1.5 text-xs md:px-4 md:py-2 md:text-sm">
