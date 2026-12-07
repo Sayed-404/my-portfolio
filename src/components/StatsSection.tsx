@@ -2,11 +2,19 @@ import { Award, Briefcase, Calendar, Code } from 'lucide-react';
 import AnimatedCounter from './AnimatedCounter';
 import ScrollReveal from './ScrollReveal';
 import { totalSkills } from './SkillsSection';
+import { certs } from './CertificationsSection';
+import { experiences } from './ExperienceSection';
 
+// Career start: May 2025, matching the CV and the Experience section.
+const CAREER_START = new Date(2025, 4, 1);
+const MS_PER_YEAR = 365.25 * 24 * 60 * 60 * 1000;
+const yearsExperience = Math.max(1, Math.floor((Date.now() - CAREER_START.getTime()) / MS_PER_YEAR));
+
+// Every number comes from the content itself, so it can't drift out of sync.
 const stats = [
-  { icon: Calendar, value: 1, suffix: '+', label: 'Years Experience' },
-  { icon: Award, value: 12, suffix: '', label: 'Certifications' },
-  { icon: Briefcase, value: 2, suffix: '', label: 'Companies' },
+  { icon: Calendar, value: yearsExperience, suffix: '+', label: 'Years Experience' },
+  { icon: Award, value: certs.length, suffix: '', label: 'Certifications' },
+  { icon: Briefcase, value: experiences.length, suffix: '', label: 'Companies' },
   { icon: Code, value: totalSkills, suffix: '', label: 'Skills' },
 ];
 

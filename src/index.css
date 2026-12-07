@@ -272,3 +272,11 @@
   0%, 100% { transform: translate(0, 0) scale(1); }
   50% { transform: translate(-40px, 40px) scale(1.15); }
 }
+
+/* Print / PDF: never leave reveal-animated blocks invisible. */
+@media print {
+  .opacity-0 {
+    opacity: 1 !important;
+    transform: none !important;
+  }
+}

@@ -1,6 +1,6 @@
 import ScrollReveal from './ScrollReveal';
 
-const experiences = [
+export const experiences = [
   {
     title: 'OCI Infrastructure Engineer',
     company: 'Zone Trading Company — Saudi Arabia (Remote)',

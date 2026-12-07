@@ -5,7 +5,7 @@ import ScrollReveal from './ScrollReveal';
 type Issuer = 'oracle' | 'cisco' | 'comptia';
 type Cert = { title: string; url: string | null; issuer: Issuer };
 
-const certs: Cert[] = [
+export const certs: Cert[] = [
   {
     title: 'Oracle Cloud Infrastructure 2025 Networking Professional',
     url: 'https://drive.google.com/file/d/1A-EuQgMsHSFqLLFKHQ7RV4YWtDQRtXiJ/view?usp=drive_link',
@@ -117,7 +117,7 @@ const CertificationsSection = () => {
   const [inView, setInView] = useState(false);
 
   useEffect(() => {
-    if (prefersReducedMotion()) {
+    if (prefersReducedMotion() || typeof IntersectionObserver === 'undefined') {
       setInView(true);
       return;
     }
@@ -133,7 +133,18 @@ const CertificationsSection = () => {
       { threshold: 0.08, rootMargin: '0px 0px -40px 0px' }
     );
     io.observe(el);
-    return () => io.disconnect();
+
+    // Safety net: if the grid is on screen and the observer never fires,
+    // reveal the cards anyway so they can never stay stuck invisible.
+    const safetyTimer = window.setTimeout(() => {
+      const rect = el.getBoundingClientRect();
+      if (rect.top < window.innerHeight && rect.bottom > 0) setInView(true);
+    }, 1500);
+
+    return () => {
+      io.disconnect();
+      window.clearTimeout(safetyTimer);
+    };
   }, []);
 
   return (
