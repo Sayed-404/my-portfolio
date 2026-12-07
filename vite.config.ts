@@ -17,7 +17,7 @@ export default defineConfig(({ mode }) => ({
     mode === "development" && componentTagger(),
     VitePWA({
       registerType: "autoUpdate",
-      includeAssets: ["favicon.png"],
+      includeAssets: ["favicon.ico", "favicon-32.png", "apple-touch-icon.png"],
       manifest: {
         name: "Sayed Mohamed Sayed - OCI Engineer",
         short_name: "Sayed Portfolio",
@@ -29,13 +29,13 @@ export default defineConfig(({ mode }) => ({
         start_url: "/my-portfolio/", // 👈 مهم مع base
         icons: [
           {
-            src: "/my-portfolio/favicon.png",
+            src: "/my-portfolio/favicon-192.png",
             sizes: "192x192",
             type: "image/png",
             purpose: "any maskable",
           },
           {
-            src: "/my-portfolio/favicon.png",
+            src: "/my-portfolio/favicon-512.png",
             sizes: "512x512",
             type: "image/png",
             purpose: "any maskable",

@@ -55,6 +55,16 @@ npm run build    # → dist/
 The GitHub Actions workflow (`.github/workflows`) already runs `npm install` + `npm run build` on push
 to `main`, so pushing these files is enough to deploy.
 
+## Follow-up (same day)
+
+- **Page title** shortened to "Sayed Mohamed | OCI Engineer" so the tab does not truncate to "Sayed Moh".
+  The longer descriptive title stays in `og:title`, `twitter:title` and the meta description.
+- **Favicon** was his photo (971x971). Replaced with a monogram: white "S" on the site gradient, as
+  `favicon.ico` (16/32/48), `favicon-32.png`, `favicon-192.png`, `favicon-512.png` and
+  `apple-touch-icon.png` (180). The PWA manifest now points at the 192 and 512 files.
+- **Fixed while there:** the old icon links were absolute (`/favicon.png`), which on GitHub Pages resolved
+  to the domain root and 404'd — the tab was showing no site icon at all. The links now use `%BASE_URL%`.
+
 ## Added
 
 - **`.gitignore`** — the repo had none, so `node_modules` and `dist` were one `git add -A` away from being
