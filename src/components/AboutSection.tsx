@@ -20,7 +20,7 @@ const AboutSection = () => {
               I hold a B.Sc. in Computers and Information from the Egyptian E-Learning University (Class of 2024), where I achieved an <span className="text-secondary font-semibold">A+</span> for my graduation project — an AI-Based Human Resource Management System.
             </p>
             <p className="text-muted-foreground leading-[1.65] text-[15px] mt-4">
-              I'm passionate about cloud architecture, automation, and cybersecurity, and I continuously develop my expertise through certifications such as OCI Architect Associate, OCI Networking Professional, and CompTIA Security+.
+              I'm passionate about cloud architecture, automation, and cybersecurity, and I continuously develop my expertise through certifications such as OCI Architect Associate, OCI Networking Professional, and Cisco CyberOps Associate.
             </p>
             </div>
           </div>
